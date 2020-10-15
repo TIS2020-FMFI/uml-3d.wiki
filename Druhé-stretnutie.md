@@ -8,7 +8,7 @@
 4. Získanie základnej predstavy čo budeme robiť na projekte, identifikácia požiadavok na nás, dve hlavné úlohy;<br>
               1. implementácia debug módu pre developera/animatora, svetielkovanie jednotlivych riadkov <br>
               2.implementácia debug modu pre analytika/pouzivatela<br>
-                    * zavedenie noveho prikazu do OAL: vyvolanie metody
-*                     vytvorenie stavoveho okna atribútov pre triedy a jeho naplnanie 
+                     a.zavedenie noveho prikazu do OAL: vyvolanie metody
+                     b.vytvorenie stavoveho okna atribútov pre triedy a jeho naplnanie 
 
 
