@@ -13,7 +13,7 @@ Naplánované body
 
 STRETNUTIE
 Adam - upravil Katalóg požiadaviek podľa poznámok od p.Petroviča, začal implementovať prvú požiadavku, diskusia so zadávateľom
-Marek ochorel, ale pracuje na na formátoch súborov a začína pripravovať testovacie scenáre
+Marek ochorel, ale pracuje na formátoch súborov a začína pripravovať testovacie scenáre
 Miriam - návrh grafického rozhrania k prvej požiadavke, plánovanie stretnutia s Lukášom, prípravy na druhú požiadavku
 Fedor -  návrh implementácie...
 
