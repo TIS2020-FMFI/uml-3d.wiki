@@ -12,13 +12,13 @@ Naplánované body
               Fedor - Návrh implementácie? Pokroky?
 
 STRETNUTIE
-Adam - upravil Katalóg požiadaviek podľa poznámok od p.Petroviča, začal implementovať prvú požiadavku, diskusia so zadávateľom
-Marek ochorel, ale pracuje na formátoch súborov a začína pripravovať testovacie scenáre
-Miriam - návrh grafického rozhrania k prvej požiadavke, plánovanie stretnutia s Lukášom, prípravy na druhú požiadavku
-Fedor -  návrh implementácie...
+* Adam - upravil Katalóg požiadaviek podľa poznámok od p.Petroviča, začal implementovať prvú požiadavku, diskusia so zadávateľom
+* Marek ochorel, ale pracuje na formátoch súborov a začína pripravovať testovacie scenáre
+* Miriam - návrh grafického rozhrania k prvej požiadavke, plánovanie stretnutia s Lukášom, prípravy na druhú požiadavku
+* Fedor -  návrh implementácie...
 
 Plán
-Stretnutie s Lukášom
-Adam pokračuje v implementácii, Marek s ním pripravuje scenáre
-Miriam dokončiť grafický návrh druhej požiadavky
-Fedor pozrieť Marekovu verziu dátového modelu a dokončiť
+* Stretnutie s Lukášom
+* Adam pokračuje v implementácii, Marek s ním pripravuje scenáre
+* Miriam dokončiť grafický návrh druhej požiadavky
+* Fedor pozrieť Marekovu verziu dátového modelu a dokončiť
