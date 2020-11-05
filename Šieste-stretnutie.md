@@ -3,7 +3,7 @@
 Účastníci : Adam Chovanec, Miriam Cidoríková, Fedor Kalantaev, Marek Ďurana, Bc. Lukáš Radosky
 
 
-Naplánované body
+* Naplánované body
 1. Lukáš - prezentácia ďalšieho postupu na projekte
 
 STRETNUTIE
@@ -11,7 +11,7 @@ STRETNUTIE
 * Marek - pracuje na testovacích scenároch, už sa to rysuje
 * Miriam - po vypočutí druhej požiadavky dorobí grafický návrh ku nej
 * Fedor -  
-* Lukáš nás extrémne vyšťavil ešte sa spamätávame, neručím za naše zdravie zajtra okolo 16
+* Lukáš nám poskytol veľmi robustný prednes požiadavky
 
 Plán
 * Adam pokračuje v implementácii, Marek s ním pripravuje scenáre, konzultovať so Samom
