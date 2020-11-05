@@ -7,7 +7,7 @@ Naplánované body
 1. Lukáš - prezentácia ďalšieho postupu na projekte
 
 STRETNUTIE
-* Adam - implementoval prvú požiadavku, ešte si to ale musíme prejsť 
+* Adam - implementuje prvú požiadavku, ešte si to ale musíme prejsť 
 * Marek - pracuje na testovacích scenároch, už sa to rysuje
 * Miriam - po vypočutí druhej požiadavky dorobí grafický návrh ku nej
 * Fedor -  
