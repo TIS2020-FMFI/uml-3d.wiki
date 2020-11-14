@@ -1,7 +1,10 @@
-# Zápisnica zo šiesteho stretnutia
+# Zápisnica zo siedmeho stretnutia
 **Dátum : 12.11.2020**
 Účastníci : Adam Chovanec, Miriam Cidoríková, Fedor Kalantaev, Marek Ďurana
 
+Kontrola práce :
+* Adam dobre pokročil s požiadavkou č.1
+* Všetci splnili svoje vytýčené úlohy na tento týždeň
 
 STRETNUTIE
 * Adam - ukázal nám čo spravil pre prvú požiadavku, riešili sme problémy čo ďalej, radil sa so Samom
@@ -16,3 +19,4 @@ Plán
 * Fedor skontroluje či je komponentný diagram v poriadku podľa otázok a pokynov od p.Petroviča, ktoré si pozrie v nahrávke
 
 
+Úlohy sa snažíme si deliť rovnomerne, tak aby sa nikto necítil ukrivdene alebo preťažene.
