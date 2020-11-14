@@ -1,6 +1,6 @@
 # Zápisnica z ôsmeho stretnutia
 **Plánovaný dátum -> 19.11.2020**
-Účastníci : Adam Chovanec, Miriam Cidoríková, Fedor Kalantaev, Marek Ďurana
+*Účastníci : Adam Chovanec, Miriam Cidoríková, Fedor Kalantaev, Marek Ďurana
 
 
 Plán :
