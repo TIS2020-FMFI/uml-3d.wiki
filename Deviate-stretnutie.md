@@ -14,7 +14,8 @@ Stretnutie :
 
 Plán :
 * Marek - premyslieť súbory do ktorých sa budú ukladať telá metód, názvy súborov
-* Adam - Odborný dozor nad pracovníkmi, bude poskytovať rady čo zistil a zmenil počas robenia prvej požiadavky
+* Adam - Odborný dozor nad pracovníkmi, bude poskytovať rady čo zistil a zmenil počas robenia prvej požiadavky, 
+         spolupráca pri ukladaní tiel metód to súborov. 
 * Miriam - vytvorenie debug okienka
 * Fedor - spolupráca na vytvárani debug okienka
 
